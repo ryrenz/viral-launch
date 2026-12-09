@@ -1,0 +1,3 @@
+# Codex skill metadata: manual-only ($viral-launch).
+policy:
+  allow_implicit_invocation: false
